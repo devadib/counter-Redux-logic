@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+    <title>counter</title>
+  </head>
+  <body>
+    <div
+      class="w-screen h-screen flex items-center justify-center flex-col gap-10"
+    >
+      <div>
+        <p class="counter text-8xl font-mono">0</p>
+      </div>
+      <div class="flex items-center justify-center gap-1">
+        <button
+          class="inc w-40 h-10 bg-blue-600 text-white border-none rounded-xl"
+        >
+          increment
+        </button>
+        <button
+          class="reset w-40 h-10 bg-blue-600 text-white border-none rounded-xl"
+        >
+          reset
+        </button>
+        <button
+          class="dec w-40 h-10 bg-blue-600 text-white border-none rounded-xl"
+        >
+          increment
+        </button>
+      </div>
+    </div>
+    <script src="https://unpkg.com/redux@4.2.1/dist/redux.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
